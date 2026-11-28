@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T17:21:00.575Z",
+  "generatedAt": "2026-11-28T16:03:14.886Z",
   "username": "KingJayan",
   "projects": [
     {
@@ -11,16 +11,16 @@
         "Browser",
         "Compatibility Layer",
         "Eaglercraft",
-        "Lwjgl",
-        "Minecraft"
+        "Java",
+        "Lwjgl"
       ],
-      "githubUrl": "https://github.com/KingJayan/flagon",
+      "githubUrl": "https://github.com/kingjayan/flagon",
       "liveUrl": "https://flagon-nu.vercel.app",
       "startDate": "07/26",
       "endDate": "",
-      "lastUpdated": "2026-11-27T16:12:40.000Z",
-      "stars": 2,
-      "commitCount": 300,
+      "lastUpdated": "2026-11-28T03:55:24.000Z",
+      "stars": 3,
+      "commitCount": 307,
       "source": "github"
     },
     {
@@ -35,13 +35,13 @@
         "TypeScript",
         "CSS"
       ],
-      "githubUrl": "https://github.com/KingJayan/dev-portfolio",
+      "githubUrl": "https://github.com/kingjayan/dev-portfolio",
       "liveUrl": "https://jayanpatel.vercel.app",
       "startDate": "07/25",
       "endDate": "",
-      "lastUpdated": "2026-11-26T17:38:07.000Z",
+      "lastUpdated": "2026-11-27T17:21:00.000Z",
       "stars": 1,
-      "commitCount": 244,
+      "commitCount": 245,
       "source": "github"
     },
     {
@@ -56,7 +56,7 @@
         "Snippets Manager",
         "TypeScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/snips",
+      "githubUrl": "https://github.com/kingjayan/snips",
       "liveUrl": "https://snips0.vercel.app",
       "startDate": "03/26",
       "endDate": "05/26",
@@ -74,7 +74,7 @@
         "TypeScript",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/glass-fox",
+      "githubUrl": "https://github.com/kingjayan/glass-fox",
       "startDate": "11/26",
       "endDate": "",
       "lastUpdated": "2026-11-17T05:03:58.000Z",
@@ -94,7 +94,7 @@
         "TypeScript",
         "CSS"
       ],
-      "githubUrl": "https://github.com/KingJayan/Doodle-Board",
+      "githubUrl": "https://github.com/kingjayan/Doodle-Board",
       "liveUrl": "https://doodle-board-rust.vercel.app",
       "startDate": "01/26",
       "endDate": "",
@@ -115,7 +115,7 @@
         "JavaScript",
         "Shell"
       ],
-      "githubUrl": "https://github.com/KingJayan/rev-hardware-client-mac",
+      "githubUrl": "https://github.com/kingjayan/rev-hardware-client-mac",
       "startDate": "10/26",
       "endDate": "",
       "lastUpdated": "2026-11-08T05:58:25.000Z",
@@ -132,7 +132,7 @@
         "Homebrew Tap",
         "Ruby"
       ],
-      "githubUrl": "https://github.com/KingJayan/homebrew-dsmx",
+      "githubUrl": "https://github.com/kingjayan/homebrew-dsmx",
       "startDate": "08/26",
       "endDate": "09/26",
       "lastUpdated": "2026-09-06T14:10:06.000Z",
@@ -152,7 +152,7 @@
         "Ide",
         "Math"
       ],
-      "githubUrl": "https://github.com/KingJayan/desmos-ide",
+      "githubUrl": "https://github.com/kingjayan/desmos-ide",
       "liveUrl": "https://desmos-ide.vercel.app",
       "startDate": "04/26",
       "endDate": "09/26",
@@ -171,7 +171,7 @@
         "Macos",
         "Mousecape"
       ],
-      "githubUrl": "https://github.com/KingJayan/mousecape-cursors",
+      "githubUrl": "https://github.com/kingjayan/mousecape-cursors",
       "startDate": "08/26",
       "endDate": "09/26",
       "lastUpdated": "2026-09-02T02:52:13.000Z",
@@ -188,7 +188,7 @@
         "Ide Plugin",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/dsmx-registry",
+      "githubUrl": "https://github.com/kingjayan/dsmx-registry",
       "startDate": "08/26",
       "endDate": "08/26",
       "lastUpdated": "2026-08-21T04:18:56.000Z",
@@ -208,7 +208,7 @@
         "JavaScript",
         "Vue"
       ],
-      "githubUrl": "https://github.com/KingJayan/tetris-clone",
+      "githubUrl": "https://github.com/kingjayan/tetris-clone",
       "startDate": "02/26",
       "endDate": "",
       "lastUpdated": "2026-08-15T16:01:55.000Z",
@@ -225,7 +225,7 @@
         "Robotics",
         "Java"
       ],
-      "githubUrl": "https://github.com/KingJayan/cosmocamp-ftc",
+      "githubUrl": "https://github.com/kingjayan/cosmocamp-ftc",
       "startDate": "08/26",
       "endDate": "08/26",
       "lastUpdated": "2026-08-15T05:48:57.000Z",
@@ -244,7 +244,7 @@
         "Minecraft",
         "Minecraft Modding Community"
       ],
-      "githubUrl": "https://github.com/KingJayan/keybinds",
+      "githubUrl": "https://github.com/kingjayan/keybinds",
       "startDate": "07/26",
       "endDate": "07/26",
       "lastUpdated": "2026-07-28T14:37:43.000Z",
@@ -263,7 +263,7 @@
         "MDX",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/gradient-hac-api",
+      "githubUrl": "https://github.com/kingjayan/gradient-hac-api",
       "liveUrl": "https://gradient-hac-api.vercel.app",
       "startDate": "05/23",
       "endDate": "07/26",
@@ -284,7 +284,7 @@
         "Reac",
         "React Native"
       ],
-      "githubUrl": "https://github.com/KingJayan/gradient",
+      "githubUrl": "https://github.com/kingjayan/gradient",
       "startDate": "05/26",
       "endDate": "07/26",
       "lastUpdated": "2026-07-24T04:04:06.000Z",
@@ -302,7 +302,7 @@
         "Robotics",
         "C++"
       ],
-      "githubUrl": "https://github.com/KingJayan/prosthetic-hand-prep4",
+      "githubUrl": "https://github.com/kingjayan/prosthetic-hand-prep4",
       "startDate": "07/26",
       "endDate": "07/26",
       "lastUpdated": "2026-07-21T02:15:16.000Z",
@@ -322,7 +322,7 @@
         "JavaScript",
         "CSS"
       ],
-      "githubUrl": "https://github.com/KingJayan/apcsp-create-task",
+      "githubUrl": "https://github.com/kingjayan/apcsp-create-task",
       "liveUrl": "https://apcsp-create-task-jp.vercel.app",
       "startDate": "03/26",
       "endDate": "04/26",
@@ -341,7 +341,7 @@
         "Python",
         "Simulator"
       ],
-      "githubUrl": "https://github.com/KingJayan/boid-sim",
+      "githubUrl": "https://github.com/kingjayan/boid-sim",
       "startDate": "06/26",
       "endDate": "07/26",
       "lastUpdated": "2026-07-12T04:17:30.000Z",
@@ -357,7 +357,7 @@
         "Python",
         "Shell"
       ],
-      "githubUrl": "https://github.com/KingJayan/snake-prep-4",
+      "githubUrl": "https://github.com/kingjayan/snake-prep-4",
       "startDate": "07/26",
       "endDate": "07/26",
       "lastUpdated": "2026-07-06T20:02:22.000Z",
@@ -373,7 +373,7 @@
         "Calculator",
         "Python"
       ],
-      "githubUrl": "https://github.com/KingJayan/python-calculator",
+      "githubUrl": "https://github.com/kingjayan/python-calculator",
       "startDate": "01/26",
       "endDate": "01/26",
       "lastUpdated": "2026-07-05T03:35:58.000Z",
@@ -390,7 +390,7 @@
         "Calculator",
         "Desmos"
       ],
-      "githubUrl": "https://github.com/KingJayan/desmos-projects",
+      "githubUrl": "https://github.com/kingjayan/desmos-projects",
       "startDate": "04/26",
       "endDate": "",
       "lastUpdated": "2026-07-01T20:30:11.000Z",
@@ -409,7 +409,7 @@
         "TypeScript",
         "CSS"
       ],
-      "githubUrl": "https://github.com/KingJayan/eclipse-newtab",
+      "githubUrl": "https://github.com/kingjayan/eclipse-newtab",
       "startDate": "06/26",
       "endDate": "06/26",
       "lastUpdated": "2026-06-29T23:29:54.000Z",
@@ -429,7 +429,7 @@
         "TypeScript",
         "Svelte"
       ],
-      "githubUrl": "https://github.com/KingJayan/workout-app",
+      "githubUrl": "https://github.com/kingjayan/workout-app",
       "startDate": "04/26",
       "endDate": "06/26",
       "lastUpdated": "2026-06-05T16:22:03.000Z",
@@ -448,7 +448,7 @@
         "Space",
         "Web Dev"
       ],
-      "githubUrl": "https://github.com/KingJayan/solarsystemsim",
+      "githubUrl": "https://github.com/kingjayan/solarsystemsim",
       "liveUrl": "https://solarsystemsim.vercel.app",
       "startDate": "11/25",
       "endDate": "05/26",
@@ -466,7 +466,7 @@
         "HTML",
         "Portfolio"
       ],
-      "githubUrl": "https://github.com/KingJayan/portfolio-3d",
+      "githubUrl": "https://github.com/kingjayan/portfolio-3d",
       "liveUrl": "https://portfolio-3d-123.vercel.app",
       "startDate": "03/26",
       "endDate": "04/26",
@@ -484,7 +484,7 @@
         "Robotics",
         "Java"
       ],
-      "githubUrl": "https://github.com/KingJayan/swerve-ftc",
+      "githubUrl": "https://github.com/kingjayan/swerve-ftc",
       "startDate": "09/25",
       "endDate": "03/26",
       "lastUpdated": "2026-03-10T22:18:40.000Z",
@@ -501,7 +501,7 @@
         "Robotics",
         "Java"
       ],
-      "githubUrl": "https://github.com/KingJayan/swerve-ftclib",
+      "githubUrl": "https://github.com/kingjayan/swerve-ftclib",
       "startDate": "03/26",
       "endDate": "03/26",
       "lastUpdated": "2026-03-10T21:50:44.000Z",
@@ -516,7 +516,7 @@
       "technologies": [
         "Python"
       ],
-      "githubUrl": "https://github.com/KingJayan/ais-coding-ai",
+      "githubUrl": "https://github.com/kingjayan/ais-coding-ai",
       "startDate": "03/26",
       "endDate": "03/26",
       "lastUpdated": "2026-03-07T23:58:38.000Z",
@@ -533,7 +533,7 @@
         "Robotics",
         "Java"
       ],
-      "githubUrl": "https://github.com/KingJayan/drifty-ftc",
+      "githubUrl": "https://github.com/kingjayan/drifty-ftc",
       "startDate": "09/25",
       "endDate": "02/26",
       "lastUpdated": "2026-02-25T04:50:12.000Z",
@@ -551,7 +551,7 @@
         "Robotics",
         "Java"
       ],
-      "githubUrl": "https://github.com/KingJayan/pf-tuner-ftc",
+      "githubUrl": "https://github.com/kingjayan/pf-tuner-ftc",
       "startDate": "09/20",
       "endDate": "02/26",
       "lastUpdated": "2026-02-24T03:20:05.000Z",
@@ -566,7 +566,7 @@
       "technologies": [
         "HTML"
       ],
-      "githubUrl": "https://github.com/KingJayan/pfp",
+      "githubUrl": "https://github.com/kingjayan/pfp",
       "startDate": "02/26",
       "endDate": "02/26",
       "lastUpdated": "2026-02-17T17:32:49.000Z",
@@ -583,7 +583,7 @@
         "CSS",
         "HTML"
       ],
-      "githubUrl": "https://github.com/KingJayan/ui-library",
+      "githubUrl": "https://github.com/kingjayan/ui-library",
       "liveUrl": "https://ui-library-123.vercel.app",
       "startDate": "10/25",
       "endDate": "02/26",
@@ -599,7 +599,7 @@
       "technologies": [
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/Cubefield-code.org",
+      "githubUrl": "https://github.com/kingjayan/Cubefield-code.org",
       "startDate": "02/26",
       "endDate": "02/26",
       "lastUpdated": "2026-02-01T00:36:16.000Z",
@@ -616,7 +616,7 @@
         "CSS",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/Instrux",
+      "githubUrl": "https://github.com/kingjayan/Instrux",
       "startDate": "01/26",
       "endDate": "01/26",
       "lastUpdated": "2026-01-27T01:47:53.000Z",
@@ -633,7 +633,7 @@
         "HTML",
         "Web Dev"
       ],
-      "githubUrl": "https://github.com/KingJayan/REFLEX",
+      "githubUrl": "https://github.com/kingjayan/REFLEX",
       "liveUrl": "https://the-reflex-game.vercel.app",
       "startDate": "01/26",
       "endDate": "01/26",
@@ -651,7 +651,7 @@
         "CSS",
         "HTML"
       ],
-      "githubUrl": "https://github.com/KingJayan/portfolio-really-old",
+      "githubUrl": "https://github.com/kingjayan/portfolio-really-old",
       "startDate": "01/26",
       "endDate": "01/26",
       "lastUpdated": "2026-01-04T23:18:19.000Z",
@@ -667,7 +667,7 @@
         "HTML",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/turbowarp92",
+      "githubUrl": "https://github.com/kingjayan/turbowarp92",
       "liveUrl": "https://turbowarp92-beta.vercel.app",
       "startDate": "12/25",
       "endDate": "12/25",
@@ -684,7 +684,7 @@
         "HTML",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/KingJayan/dark-mode-extension",
+      "githubUrl": "https://github.com/kingjayan/dark-mode-extension",
       "startDate": "05/25",
       "endDate": "05/25",
       "lastUpdated": "2025-05-07T22:57:40.000Z",
