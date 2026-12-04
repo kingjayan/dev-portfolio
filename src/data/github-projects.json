@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-03T08:50:03.192Z",
+  "generatedAt": "2026-12-04T15:46:40.079Z",
   "username": "KingJayan",
   "projects": [
+    {
+      "id": "dev-portfolio",
+      "title": "Dev Portfolio",
+      "description": "my dev portfolio",
+      "technologies": [
+        "Framer Motion",
+        "Github Api",
+        "Portfolio",
+        "Portfolio Website",
+        "TypeScript",
+        "CSS"
+      ],
+      "githubUrl": "https://github.com/kingjayan/dev-portfolio",
+      "liveUrl": "https://jayanpatel.vercel.app",
+      "startDate": "07/25",
+      "endDate": "",
+      "lastUpdated": "2026-12-03T08:50:03.000Z",
+      "stars": 1,
+      "commitCount": 250,
+      "source": "github"
+    },
     {
       "id": "flagon",
       "title": "Flagon",
@@ -21,27 +42,6 @@
       "lastUpdated": "2026-12-03T04:19:35.000Z",
       "stars": 3,
       "commitCount": 344,
-      "source": "github"
-    },
-    {
-      "id": "dev-portfolio",
-      "title": "Dev Portfolio",
-      "description": "my dev portfolio",
-      "technologies": [
-        "Framer Motion",
-        "Github Api",
-        "Portfolio",
-        "Portfolio Website",
-        "TypeScript",
-        "CSS"
-      ],
-      "githubUrl": "https://github.com/kingjayan/dev-portfolio",
-      "liveUrl": "https://jayanpatel.vercel.app",
-      "startDate": "07/25",
-      "endDate": "",
-      "lastUpdated": "2026-12-02T04:08:45.000Z",
-      "stars": 1,
-      "commitCount": 249,
       "source": "github"
     },
     {
