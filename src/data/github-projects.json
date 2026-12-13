@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:59:39.973Z",
+  "generatedAt": "2026-12-13T22:43:26.830Z",
   "username": "KingJayan",
   "projects": [
     {
@@ -18,9 +18,9 @@
       "liveUrl": "https://flagon-nu.vercel.app",
       "startDate": "07/26",
       "endDate": "",
-      "lastUpdated": "2026-12-12T21:35:26.000Z",
+      "lastUpdated": "2026-12-13T06:13:06.000Z",
       "stars": 4,
-      "commitCount": 373,
+      "commitCount": 382,
       "source": "github"
     },
     {
@@ -39,9 +39,9 @@
       "liveUrl": "https://jayanpatel.vercel.app",
       "startDate": "07/25",
       "endDate": "",
-      "lastUpdated": "2026-12-12T00:18:30.000Z",
+      "lastUpdated": "2026-12-12T22:59:40.000Z",
       "stars": 1,
-      "commitCount": 258,
+      "commitCount": 259,
       "source": "github"
     },
     {
