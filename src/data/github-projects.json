@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-24T14:44:43.517Z",
+  "generatedAt": "2026-12-25T14:37:02.978Z",
   "username": "KingJayan",
   "projects": [
+    {
+      "id": "mosso-ftc",
+      "title": "Mosso Ftc",
+      "description": "Auto-tuner for FTC flywheels, made in Java and Python",
+      "technologies": [
+        "Feedforward",
+        "First Tech Challenge",
+        "Flywheel",
+        "Ftc",
+        "Ftc Java",
+        "Ftc Robot Controller"
+      ],
+      "githubUrl": "https://github.com/kingjayan/mosso-ftc",
+      "startDate": "12/26",
+      "endDate": "",
+      "lastUpdated": "2026-12-25T13:49:02.000Z",
+      "stars": 1,
+      "commitCount": 99,
+      "source": "github"
+    },
     {
       "id": "dev-portfolio",
       "title": "Dev Portfolio",
@@ -18,9 +38,9 @@
       "liveUrl": "https://jayanpatel.vercel.app",
       "startDate": "07/25",
       "endDate": "",
-      "lastUpdated": "2026-12-23T14:45:08.000Z",
+      "lastUpdated": "2026-12-24T14:44:43.000Z",
       "stars": 1,
-      "commitCount": 270,
+      "commitCount": 271,
       "source": "github"
     },
     {
