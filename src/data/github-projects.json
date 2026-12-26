@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:37:02.978Z",
+  "generatedAt": "2026-12-26T14:02:01.589Z",
   "username": "KingJayan",
   "projects": [
     {
@@ -17,9 +17,9 @@
       "githubUrl": "https://github.com/kingjayan/mosso-ftc",
       "startDate": "12/26",
       "endDate": "",
-      "lastUpdated": "2026-12-25T13:49:02.000Z",
+      "lastUpdated": "2026-12-26T12:35:31.000Z",
       "stars": 1,
-      "commitCount": 99,
+      "commitCount": 122,
       "source": "github"
     },
     {
@@ -38,9 +38,9 @@
       "liveUrl": "https://jayanpatel.vercel.app",
       "startDate": "07/25",
       "endDate": "",
-      "lastUpdated": "2026-12-24T14:44:43.000Z",
+      "lastUpdated": "2026-12-25T14:37:03.000Z",
       "stars": 1,
-      "commitCount": 271,
+      "commitCount": 272,
       "source": "github"
     },
     {
