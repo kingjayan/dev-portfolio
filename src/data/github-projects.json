@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-27T14:19:10.157Z",
+  "generatedAt": "2026-12-28T17:36:45.502Z",
   "username": "KingJayan",
   "projects": [
+    {
+      "id": "dev-portfolio",
+      "title": "Dev Portfolio",
+      "description": "my dev portfolio",
+      "technologies": [
+        "Framer Motion",
+        "Github Api",
+        "Portfolio",
+        "Portfolio Website",
+        "TypeScript",
+        "CSS"
+      ],
+      "githubUrl": "https://github.com/kingjayan/dev-portfolio",
+      "liveUrl": "https://jayanpatel.vercel.app",
+      "startDate": "07/25",
+      "endDate": "",
+      "lastUpdated": "2026-12-27T14:19:10.000Z",
+      "stars": 1,
+      "commitCount": 274,
+      "source": "github"
+    },
     {
       "id": "mosso-ftc",
       "title": "Mosso Ftc",
@@ -20,27 +41,6 @@
       "lastUpdated": "2026-12-27T08:29:21.000Z",
       "stars": 1,
       "commitCount": 144,
-      "source": "github"
-    },
-    {
-      "id": "dev-portfolio",
-      "title": "Dev Portfolio",
-      "description": "my dev portfolio",
-      "technologies": [
-        "Framer Motion",
-        "Github Api",
-        "Portfolio",
-        "Portfolio Website",
-        "TypeScript",
-        "CSS"
-      ],
-      "githubUrl": "https://github.com/kingjayan/dev-portfolio",
-      "liveUrl": "https://jayanpatel.vercel.app",
-      "startDate": "07/25",
-      "endDate": "",
-      "lastUpdated": "2026-12-26T14:02:01.000Z",
-      "stars": 1,
-      "commitCount": 273,
       "source": "github"
     },
     {
